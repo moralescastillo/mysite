@@ -62,3 +62,10 @@ defaults:
 sass:
   sass_dir: _sass
   style: compressed
+# portfolio notes, not site pages
+exclude:
+  - docs
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/
